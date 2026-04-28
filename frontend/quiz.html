@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Online Quiz - PDMS</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="./assets/css/style.css" />
+</head>
+
+<body class="min-h-screen bg-[#FAF9E6]">
+
+  <!-- Header -->
+  <header class="bg-teal-700 text-white py-6 shadow-md text-center">
+    <h1 class="text-3xl font-bold tracking-wide">Placement Drive Management System</h1>
+    <p class="text-teal-100 text-sm">Indore Institute Of Science And Technology</p>
+  </header>
+
+  <!-- Breadcrumb -->
+  <div class="max-w-5xl mx-auto mt-4 text-sm text-gray-600 px-4">
+    Home / Placement Drives / <span class="font-semibold text-gray-900">Online Quiz</span>
+    <a id="backToDrives" class="float-right text-teal-700 hover:underline cursor-pointer">← Back to Placement Drives</a>
+  </div>
+
+  <!-- MAIN QUIZ CARD -->
+  <div class="max-w-5xl mx-auto bg-white rounded-3xl shadow-xl p-8 mt-6 border border-gray-200">
+
+    <!-- Header Row -->
+    <div class="flex items-center justify-between mb-4">
+      <div>
+        <h2 id="quizTitleHeading" class="text-2xl font-extrabold text-gray-900">APPTITUDE ROUND</h2>
+        <p class="text-sm text-gray-600">
+          This quiz has been created by the company for the selected placement drive.
+        </p>
+      </div>
+
+      <div class="flex items-center gap-4">
+    <span class="text-sm font-medium text-gray-700">TIME REMAINING</span>
+    <span id="quizTimer" class="text-red-600 font-bold">--:--</span>
+
+    <button id="startQuizBtn"
+      class="px-6 py-2 bg-teal-600 text-white font-semibold rounded-full shadow hover:bg-teal-700 transition">
+      Start Quiz
+    </button>
+</div>
+
+      </div>
+    </div>
+
+    <!-- Student Details -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 my-6">
+      <div>
+        <label class="block text-sm font-medium text-gray-700">Your Name</label>
+        <input
+          id="studentQuizName"
+          type="text"
+          readonly
+          placeholder="Loading..."
+          class="mt-1 w-full rounded-xl border border-gray-300 px-3 py-2 text-sm bg-gray-100 cursor-not-allowed"
+        />
+      </div>
+
+      <div>
+        <label class="block text-sm font-medium text-gray-700">Your Email</label>
+        <input
+          id="studentQuizEmail"
+          type="email"
+          readonly
+          placeholder="Loading..."
+          class="mt-1 w-full rounded-xl border border-gray-300 px-3 py-2 text-sm bg-gray-100 cursor-not-allowed"
+        />
+      </div>
+    </div>
+
+    <!-- Loading text -->
+    <p id="quizLoading" class="text-center text-gray-500">Loading quiz...</p>
+
+    <!-- Quiz Questions -->
+    <div id="quizContent" class="space-y-6 hidden"></div>
+
+    <!-- Submit Button -->
+    <div id="quizActions" class="mt-6 hidden justify-center">
+      <button
+        id="submitQuizBtn"
+        class="bg-green-600 hover:bg-green-700 text-white font-semibold px-6 py-2 rounded-full shadow-md hover:shadow-lg transition">
+        Submit Quiz
+      </button>
+    </div>
+
+    <!-- Quiz Result -->
+    <div id="quizResult" class="hidden mt-8 p-6 bg-green-50 border border-green-200 rounded-2xl text-center">
+      <h3 class="text-lg font-bold text-green-700">Quiz Completed!</h3>
+      <p id="quizResultText" class="mt-2 text-green-800 font-semibold"></p>
+    </div>
+  </div>
+
+  <script src="./assets/js/main.js" defer></script>
+</body>
+</html>

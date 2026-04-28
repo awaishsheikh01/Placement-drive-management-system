@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Company / Drive Registration - PDMS</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="./assets/css/style.css" />
+</head>
+
+<body class="bg-yellow-50 text-gray-900">
+  <!-- Header -->
+  <header class="bg-teal-600 text-white py-5 shadow-md text-center">
+    <h1 class="text-3xl font-bold">Placement Drive Management System</h1>
+    <p class="text-teal-100">Indore Institute Of Science And Technology</p>
+  </header>
+
+  <!-- Main -->
+  <main class="min-h-[calc(100vh-80px)] flex items-center justify-center px-4 py-10">
+    <div class="w-full max-w-4xl bg-white rounded-3xl shadow-xl border border-gray-200 p-6 sm:p-10">
+      <div class="flex items-center justify-between mb-6">
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-gray-900">
+          Company / Drive Registration
+        </h2>
+
+        <button
+          id="backCompanyHome"
+          class="text-xs sm:text-sm text-teal-700 font-semibold hover:underline"
+        >
+          ← Back to Home
+        </button>
+      </div>
+
+      <form id="companyRegisterForm" class="space-y-6">
+        <!-- Company Name -->
+        <div>
+          <label class="block text-sm font-medium text-gray-700" for="companyName">
+            Company Name
+          </label>
+          <input
+            id="companyName"
+            name="companyName"
+            type="text"
+            required
+            class="mt-1 w-full rounded-xl border border-gray-300 px-3 py-2 text-sm outline-none focus:ring-2 focus:ring-teal-500"
+            placeholder="Enter company name"
+          />
+        </div>
+
+        <!-- Company Email -->
+        <div>
+          <label class="block text-sm font-medium text-gray-700" for="companyEmail">
+            Company Email
+          </label>
+          <input
+            id="companyEmail"
+            name="companyEmail"
+            type="email"
+            required
+            class="mt-1 w-full rounded-xl border border-gray-300 px-3 py-2 text-sm outline-none focus:ring-2 focus:ring-teal-500"
+            placeholder="Enter company email"
+          />
+        </div>
+
+        <!-- Password for Company Login + eye icon -->
+        <div>
+          <label class="block text-sm font-medium text-gray-700" for="companyPassword">
+            Set Password for Company Login
+          </label>
+
+          <div class="mt-1 relative">
+            <input
+              id="companyPassword"
+              name="password"
+              type="password"
+              required
+              class="w-full rounded-xl border border-gray-300 px-3 py-2 pr-10 text-sm outline-none focus:ring-2 focus:ring-teal-500"
+              placeholder="Enter password for login"
+            />
+            <button
+              type="button"
+              id="companyPasswordToggle"
+              class="absolute inset-y-0 right-3 flex items-center text-gray-500 hover:text-gray-700"
+            >
+              <span id="companyPasswordIcon" class="w-5 h-5"></span>
+            </button>
+          </div>
+
+          <p class="mt-1 text-xs text-gray-500">
+            This password will be used on the Company Login page.
+          </p>
+        </div>
+
+        <!-- Phone -->
+        <div>
+          <label class="block text-sm font-medium text-gray-700" for="companyPhone">
+            Phone Number
+          </label>
+          <input
+            id="companyPhone"
+            name="phone"
+            type="tel"
+            required
+            class="mt-1 w-full rounded-xl border border-gray-300 px-3 py-2 text-sm outline-none focus:ring-2 focus:ring-teal-500"
+            placeholder="9876543210"
+          />
+        </div>
+
+        <!-- Job Role + Package -->
+        <div class="grid gap-4 sm:grid-cols-2">
+          <div>
+            <label class="block text-sm font-medium text-gray-700" for="jobRole">
+              Job Role
+            </label>
+            <input
+              id="jobRole"
+              name="jobRole"
+              type="text"
+              required
+              class="mt-1 w-full rounded-xl border border-gray-300 px-3 py-2 text-sm outline-none focus:ring-2 focus:ring-teal-500"
+              placeholder="e.g. Software Engineer"
+            />
+          </div>
+
+          <div>
+            <label class="block text-sm font-medium text-gray-700" for="package">
+              Package (LPA)
+            </label>
+            <input
+              id="package"
+              name="package"
+              type="text"
+              class="mt-1 w-full rounded-xl border border-gray-300 px-3 py-2 text-sm outline-none focus:ring-2 focus:ring-teal-500"
+              placeholder="e.g. 6.5"
+            />
+          </div>
+        </div>
+
+        <!-- Drive Date -->
+        <div>
+          <label class="block text-sm font-medium text-gray-700" for="driveDate">
+            Drive Date
+          </label>
+          <input
+            id="driveDate"
+            name="driveDate"
+            type="date"
+            required
+            class="mt-1 w-full rounded-xl border border-gray-300 px-3 py-2 text-sm outline-none focus:ring-2 focus:ring-teal-500"
+          />
+        </div>
+
+        <!-- Eligible Branches (checkboxes) -->
+        <div>
+          <p class="block text-sm font-medium text-gray-700 mb-1">
+            Eligible Branches
+          </p>
+          <div class="grid grid-cols-2 sm:grid-cols-3 gap-2 text-sm">
+            <label class="inline-flex items-center gap-2">
+              <input type="checkbox" name="eligibleBranches" value="CSE" class="rounded" />
+              <span>CSE</span>
+            </label>
+            <label class="inline-flex items-center gap-2">
+              <input type="checkbox" name="eligibleBranches" value="IT" class="rounded" />
+              <span>IT</span>
+            </label>
+            <label class="inline-flex items-center gap-2">
+              <input type="checkbox" name="eligibleBranches" value="ECE" class="rounded" />
+              <span>ECE</span>
+            </label>
+            <label class="inline-flex items-center gap-2">
+              <input type="checkbox" name="eligibleBranches" value="ME" class="rounded" />
+              <span>ME</span>
+            </label>
+            <label class="inline-flex items-center gap-2">
+              <input type="checkbox" name="eligibleBranches" value="CIVIL" class="rounded" />
+              <span>CIVIL</span>
+            </label>
+          </div>
+        </div>
+
+        <!-- Required Skills (textarea – used by your overlay JS) -->
+        <div>
+          <label class="block text-sm font-medium text-gray-700" for="requiredSkills">
+            Required Skills / Job Description
+          </label>
+          <div class="mt-1">
+            <textarea
+              id="requiredSkills"
+              name="requiredSkills"
+              rows="3"
+              class="w-full rounded-xl border border-gray-300 px-3 py-2 text-sm outline-none focus:ring-2 focus:ring-teal-500"
+              placeholder="Short description of role, tech stack, skills etc."
+            ></textarea>
+          </div>
+        </div>
+
+        <!-- Success message -->
+        <p id="companySuccessMsg" class="hidden text-sm mt-1 text-green-600"></p>
+
+        <!-- Submit -->
+        <button
+          type="submit"
+          class="w-full sm:w-52 mt-4 inline-flex justify-center rounded-full bg-teal-600 px-4 py-2.5 text-sm font-semibold text-white shadow-md hover:bg-teal-700 hover:shadow-lg transition"
+        >
+          Submit Drive
+        </button>
+      </form>
+    </div>
+  </main>
+
+  <script src="./assets/js/main.js" defer></script>
+
+  <!-- Page-specific eye toggle -->
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      const input = document.getElementById("companyPassword");
+      const btn = document.getElementById("companyPasswordToggle");
+      const icon = document.getElementById("companyPasswordIcon");
+      if (!input || !btn || !icon) return;
+
+      let visible = false;
+
+      const eyeOpen = `
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" fill="none"
+          viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+            d="M13.875 18.825A10.05 10.05 0 0112 19c-4.477
+               0-8.268-2.943-9.542-7a9.97 9.97 0
+               012.777-4.249M6.62 6.62A9.955 9.955 0
+               0112 5c4.477 0 8.268 2.943 9.542
+               7a9.968 9.968 0 01-4.043 5.305M15
+               12a3 3 0 00-5.197-2.055M3 3l18 18" />
+        </svg>`;
+      const eyeClosed = `
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" fill="none"
+          viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+            d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+            d="M2.458 12C3.732 7.943 7.523 5 12
+               5c4.477 0 8.268 2.943 9.542 7-1.274
+               4.057-5.065 7-9.542
+               7-4.477 0-8.268-2.943-9.542-7z" />
+        </svg>`;
+
+      icon.innerHTML = eyeClosed;
+
+      btn.addEventListener("click", function () {
+        visible = !visible;
+        input.type = visible ? "text" : "password";
+        icon.innerHTML = visible ? eyeOpen : eyeClosed;
+      });
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Placement Drives - PDMS</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="./assets/css/style.css" />
+</head>
+
+<body class="bg-yellow-50 text-gray-800">
+  <!-- Header -->
+  <header class="bg-teal-600 text-white py-5 shadow-md text-center">
+    <h1 class="text-3xl font-bold">Placement Drive Management System</h1>
+    <p class="text-teal-100">Indore Institute Of Science And Technology</p>
+  </header>
+
+  <!-- Main Section -->
+    <main class="max-w-5xl mx-auto px-4 py-8">
+
+    <div class="flex items-center justify-between">
+      <!-- Left side: Title + Description -->
+      <div>
+        <h2 class="text-3xl font-extrabold text-gray-900">
+          Placement Drives
+        </h2>
+        <p class="mt-1 text-sm text-gray-600">
+          View all active and upcoming company drives and start your application.
+        </p>
+      </div>
+
+      <!-- Right side: Back button -->
+      <button
+        id="backToHomeFromDrives"
+        class="text-teal-700 font-semibold hover:underline"
+      >
+        ← Back to Home
+      </button>
+    </div>
+
+    </div>
+
+    <!-- Filter Buttons + Search -->
+    <div class="mt-6 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+
+      <!-- FILTER BUTTONS -->
+      <div class="flex gap-2 text-sm">
+        <button id="filterAll" class="px-4 py-1 bg-teal-600 text-white rounded-full font-medium">
+          All Drives
+        </button>
+        <button id="filterOngoing" class="px-4 py-1 bg-gray-200 rounded-full">
+          Ongoing
+        </button>
+        <button id="filterUpcoming" class="px-4 py-1 bg-gray-200 rounded-full">
+          Upcoming
+        </button>
+        <button id="filterClosed" class="px-4 py-1 bg-gray-200 rounded-full">
+          Closed
+        </button>
+      </div>
+
+      <!-- SEARCH BAR -->
+      <div class="relative w-full sm:w-72">
+        <input
+          id="searchDrives"
+          type="text"
+          placeholder="Search by company or role"
+          class="w-full rounded-xl border border-gray-300 px-3 py-2 outline-none focus:ring-2 focus:ring-teal-500"
+        />
+        <span class="absolute right-3 top-2.5 text-gray-400">🔍</span>
+      </div>
+    </div>
+
+    <!-- Drives List -->
+    <section
+      class="mt-6 bg-white rounded-3xl shadow-xl border border-gray-200 px-6 py-5"
+    >
+      <div id="drivesList" class="grid gap-4 sm:grid-cols-2">
+        <!-- JS Inserts Cards Here -->
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Scripts -->
+  <script src="./assets/js/main.js" defer></script>
+</body>
+</html>

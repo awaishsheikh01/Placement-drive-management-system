@@ -1,0 +1,19 @@
+/* Global background + fonts to match your design */
+body {
+  @apply bg-yellow-50 text-gray-800;
+}
+
+/* Main centered card container used in drives & quiz pages */
+.main-card {
+  @apply max-w-5xl mx-auto mt-10 bg-white rounded-3xl shadow-lg px-8 py-10;
+}
+
+/* Sub-card for each drive row */
+.drive-card {
+  @apply bg-gray-100 rounded-2xl px-6 py-5 flex items-center justify-between mt-6;
+}
+
+/* Back link style */
+.back-link {
+  @apply text-teal-600 text-sm mt-6 inline-block hover:underline;
+}
